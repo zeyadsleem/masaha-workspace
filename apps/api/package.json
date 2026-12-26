@@ -1,0 +1,23 @@
+{
+ "name": "@masaha/api",
+ "version": "0.1.0",
+ "type": "module",
+ "scripts": {
+  "dev": "wrangler dev",
+  "deploy": "wrangler deploy",
+  "db:generate": "drizzle-kit generate --config=drizzle.config.mjs"
+ },
+ "dependencies": {
+  "@masaha/contracts": "*",
+  "@masaha/domain": "*",
+  "@orpc/server": "^1.17.4",
+  "better-auth": "^1.7.31",
+  "drizzle-orm": "^0.45.4",
+  "hono": "^5.0.5",
+  "zod": "^4.6.7"
+ },
+ "devDependencies": {
+  "drizzle-kit": "^0.31.11",
+  "wrangler": "^4.177.0"
+ }
+}

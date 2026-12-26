@@ -1,0 +1,5 @@
+export const SITE='https://masaha-workspace.pages.dev';
+export const seo={title:'مساحة | نظام إدارة الورك سبيس والكاشير والحجوزات',description:'مساحة: نظام عربي لإدارة مساحات العمل المشتركة — صالة 20 كرسي، 3 غرف اجتماعات، مكاتب شهرية، جلسات وكاشير ومنتجات وفواتير وحجوزات واشتراكات 300/450/700 جنيه، للمدير والموظف.',url:SITE+'/',image:SITE+'/og.png'};
+export const jsonLd={'@context':'https://schema.org','@graph':[
+ {'@type':'SoftwareApplication',name:'مساحة — Masaha Workspace',applicationCategory:'BusinessApplication',operatingSystem:'Web',url:SITE+'/',inLanguage:['ar','en'],description:seo.description,offers:[{name:'ساعة صالة',price:20,priceCurrency:'EGP'},{name:'يوم كامل',price:60,priceCurrency:'EGP'},{name:'اشتراك أسبوعي',price:300,priceCurrency:'EGP'},{name:'اشتراك أسبوعين',price:450,priceCurrency:'EGP'},{name:'اشتراك شهري',price:700,priceCurrency:'EGP'}].map(o=>({'@type':'Offer',...o}))},
+ {'@type':'LocalBusiness',name:'مساحة',url:SITE+'/',priceRange:'EGP 20–700',description:'مساحة عمل مشتركة: صالة 20 كرسي و3 غرف ومكاتب شهرية.'}]};

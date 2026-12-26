@@ -1,0 +1,11 @@
+name="masaha-api"
+main="src/index.mjs"
+compatibility_date="2026-12-01"
+workers_dev=true
+[vars]
+BETTER_AUTH_URL="https://masaha-api.zeyadsleem1.workers.dev"
+[[d1_databases]]
+binding="DB"
+database_name="masaha-db"
+database_id="61b5281f-cf1a-461c-a42d-fccb06b7dbfd"
+migrations_dir="migrations"

@@ -1,0 +1,17 @@
+{
+ "name": "masaha-workspace",
+ "private": true,
+ "type": "module",
+ "workspaces": [
+  "apps/*",
+  "packages/*"
+ ],
+ "scripts": {
+  "dev:api": "npm -w @masaha/api run dev",
+  "dev:web": "npm -w @masaha/web run dev",
+  "build": "npm -w @masaha/web run build",
+  "test": "node --test packages/domain/src/*.test.mjs apps/api/test/*.test.mjs",
+  "deploy:api": "npm -w @masaha/api run deploy",
+  "deploy:web": "wrangler pages deploy apps/web/build --project-name masaha-workspace"
+ }
+}
